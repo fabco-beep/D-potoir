@@ -1,0 +1,42 @@
+<!DOCTYPE html> <!--Obligatoire-->
+<html lang="fr"> <!--pour mettre en français-->
+<head>  <!--pour le titre de la PAGE onglet-->
+    <title>TP Web Plus d'infos</title> 
+        <link rel="shortcut icon" href="Icone.png"> <!--on crée un lien vers un fichier qui met l'icone d'onglet via href-->
+        <link rel="stylesheet" href="style.css"> <!--on insere la mise en page via href-->
+        <link rel="stylesheet" href="style.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <meta charset="utf-8">
+</head>
+
+<body style="background-color: rgb(208, 204, 194);">
+    <a href="index.html" class="BontonRetour"> <img src="LogoGI.jpg" alt="" width="100" height="100"></a>
+    
+    <div class="container_informations">
+        <div>
+
+            <h2>Plus d'informations</h2>
+
+            <iframe src="https://www-ensibs.univ-ubs.fr/fr/index.html"
+        height="300px"width="100%" id="Iframe_ENSIBS"></iframe>
+
+            <p> Découvrir plus d'infoq sur notre site:</p><a href="https://www-ensibs.univ-ubs.fr/fr/index.html" style="color: aqua;">ensibs.fr</a>
+
+            <h2>Nous contacter</h2>
+            <h3 id="MyfooterJS2">Retrouver nous sur notre site de Lorient.</h3>
+        </div>
+
+        <div>
+            <button type="button" onclick="AfficherLieu()" id="button-myfooter">Retrouvez nous!</button>
+            <script src="plusInfos.js"></script>
+        </div>
+
+        <div>
+            <!--Affichagae de la date et de l'heure par JS-->
+            <h2>Dernière consultation</h2>
+            <button type="button" onclick="AfficherDate()">Cliquer ici.</button>
+            <script src="plusInfos.js"></script>
+            <p id="section"></p>
+        </div>
+    </div>
+</body>

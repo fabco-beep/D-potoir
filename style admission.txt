@@ -1,0 +1,73 @@
+.container_informations{
+    width: 80%;
+    margin: 2px auto; /*Centre le contenu*/
+    padding: 30px;
+}
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse; /*bordures adjacentes des cellules*/
+}
+th{
+    text-align: left;
+}
+
+/*Table2*/
+caption{
+    caption-side: top;/*Légende au-dessus du tableau*/
+    font-size: 18px;
+    margin-bottom: 10px;/*Espace entre la légende et le tableau*/
+    font-weight: bold;
+    text-align: center;/*Centrer la légende*/
+    color: green; /*Couleur verte*/
+}
+
+/*Styles spcifiques pour le troisième tableau*/
+.third-table{
+    border: 1px solid;
+    border-collapse: collapse;
+}
+.third-table tr:nth-child(even){
+    background-color: rgba(150,212, 212, 0.4);
+
+}
+.third-table th:nth-child(even), .third-table td:nth-child(even){
+    background-color: rgba(150,212, 212, 0.4);
+    
+}
+
+/*Élément avec Id "myfooter"*/
+/* Le "#" est le pointeur de l'Id
+Le "." celui de la classe*/
+#myfooter{
+    background-color:lightblue;
+    color: black;
+    padding: 40px;
+    text-align: center;
+}
+/*Pied de page avec bouton*/
+#myfooterJS{
+    font-size: 36px;
+    text-align: center;
+    margin-top: 20px;
+    text-transform: uppercase;/*Transformer le texte en majuscule et LOWERCASE pour minuscule*/
+    letter-spacing: 2px;
+}
+#myfooterJS:hover{/*Styles lorsque l'élément "myfooter"est survolé*/
+    color:green;
+}
+#button-myfooter{
+    display: block; /*Afficher tant que bloc pour occuper toute la largeur*/
+    margin: 50px auto;
+    cursor: pointer;
+    background-color: lightblue; /*Couleur de fond du bouton*/
+    color: black;/* Couleur du texte*/
+    border: 5px solid black; /*Bordure*/
+    padding: 15px 40px;/*Espacemnt intérieur*/
+    text-align: center; /*Alignement du texte*/
+    font-size: 22px;/*Taille de la police*/
+    font-weight: bold;/*Poids de la police*/
+    font-family: 'Times New Roman';/*Typographie*/
+}
+#button-myfooter:hover{
+    background-color:green;
+}
